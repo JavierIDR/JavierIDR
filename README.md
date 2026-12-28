@@ -26,65 +26,20 @@
 
 ## About Me
 
-I'm a **Full Stack Developer with a strong focus on Backend Engineering**, building scalable services, APIs, integrations, and modern web applications.
+I'm a **Full Stack Developer with a strong focus on Backend Engineering**, passionate about building scalable, reliable, and maintainable software solutions.
 
-I work primarily with **TypeScript, Node.js, and NestJS**, with additional experience in **C# and .NET** for backend development.
+I work primarily with **TypeScript, Node.js, and NestJS**, with additional experience in **C# and .NET**, developing backend services, APIs, system integrations, and modern web applications.
 
-Currently working in the **Fintech & Payments** space, developing and integrating solutions involving **payments, banking APIs, crypto infrastructure, custody, and compliance**.
+I'm particularly interested in **Software Architecture, System Design, API Development, and Automation**, with a focus on clean code, performance, security, and solving complex technical challenges.
 
-Alongside my professional work, I'm expanding my knowledge in **AI Engineering**, with a focus on Python for AI and the development of AI-powered applications.
+I'm also expanding my knowledge in **AI Engineering**, exploring Python, artificial intelligence, and the development of intelligent applications that solve real-world problems.
+
+I believe in continuous learning, technical excellence, and building technology that makes a meaningful impact.
 
 > **Better software for a smarter tomorrow.**
 
 ---
 
-## Core Expertise
-
-<table>
-<tr>
-
-<td width="33%" align="center">
-
-### Backend Development
-
-**Scalable APIs & Services**
-
-REST APIs  
-Authentication  
-Business Logic  
-Database Integration
-
-</td>
-
-<td width="33%" align="center">
-
-### API Integrations
-
-**Third-party Integrations**
-
-Financial APIs  
-Banking APIs  
-External Services  
-WebSockets
-
-</td>
-
-<td width="33%" align="center">
-
-### Full Stack Development
-
-**Modern Web Applications**
-
-Backend-first Development  
-Frontend Integration  
-End-to-End Features
-
-</td>
-
-</tr>
-</table>
-
----
 
 # Tech Stack
 
@@ -124,91 +79,6 @@ End-to-End Features
 
 ---
 
-## Professional Experience
-
-<div align="center">
-
-### Engineering
-
-![Backend](https://img.shields.io/badge/Backend_Development-111111?style=flat-square)
-![REST](https://img.shields.io/badge/REST_APIs-111111?style=flat-square)
-![Integrations](https://img.shields.io/badge/Third--party_Integrations-111111?style=flat-square)
-![Auth](https://img.shields.io/badge/Authentication_%26_Authorization-111111?style=flat-square)
-![WebSockets](https://img.shields.io/badge/WebSockets-111111?style=flat-square)
-
-### Fintech & Payments
-
-![Fintech](https://img.shields.io/badge/Fintech-003B2F?style=flat-square)
-![Payments](https://img.shields.io/badge/Payments-003B2F?style=flat-square)
-![Banking](https://img.shields.io/badge/Banking_APIs-003B2F?style=flat-square)
-![Crypto](https://img.shields.io/badge/Crypto_Infrastructure-003B2F?style=flat-square)
-![Custody](https://img.shields.io/badge/Custody-003B2F?style=flat-square)
-![Compliance](https://img.shields.io/badge/Compliance-003B2F?style=flat-square)
-
-### Other Domains
-
-![Ecommerce](https://img.shields.io/badge/E--commerce-111111?style=flat-square)
-
-</div>
-
----
-
-## Currently Exploring
-
-<table>
-<tr>
-
-<td width="50%">
-
-### AI Engineering
-
-Currently deepening my knowledge in:
-
-- **AI Engineering fundamentals**
-- **Python for AI**
-- **AI-powered applications**
-- **AI integrations**
-- Building practical AI projects
-
-</td>
-
-<td width="50%">
-
-### Engineering Growth
-
-Continuing to strengthen:
-
-- **Backend Architecture**
-- **Scalable Systems**
-- Software design & best practices
-- New technologies & tools
-- Production-ready development
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-### Backend Engineering + AI
-
-**My direction: combining strong software engineering foundations with AI to build intelligent, scalable software.**
-
-</div>
-
----
-
-<div align="center">
-
-# Let's Build Something Great.
-
-### Ideas → Code → Technology → Impact
-
-I'm always open to discussing interesting projects, technology,  
-software engineering, and new opportunities.
 
 <br>
 
